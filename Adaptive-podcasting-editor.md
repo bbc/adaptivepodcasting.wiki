@@ -46,7 +46,7 @@ Start at: Specifies a time delay before this element will begin to play. This de
 
 Duration: Specifies how long the audio file added should play for. This is denoted in the format hh:mm:ss.
 
-## Text To Speech
+### Text To Speech
 
 ![image18](https://user-images.githubusercontent.com/1649922/188458984-5a2dd404-48e7-4f99-9a2c-2d3af87f2f10.png)
 
@@ -56,7 +56,7 @@ Creates an Text To Speech element on the graph, allowing the user to write freef
 
 It is recommended to think of each element as everything you would add before a full stop. Longer passages of text are difficult to manage in the editor due to space. The space limit is deliberate due to the jarring nature of playing text to speech in the previewer and on the device.
 
-## Sensor Value
+### Sensor Value
 
 ![image53](https://user-images.githubusercontent.com/1649922/188459322-dc7886c6-d596-4dd1-bd90-1d0c25945e97.png)
 
@@ -64,7 +64,6 @@ _The sensor value element with its different options_
 
 
 Sensor value will read out the data of the sensor/data source using the text to speech engine. All of these are set in the previewer values in the web editor, but change to the device in the Android app/player.
-
 
 * light sensor (light/dark)
 
@@ -130,7 +129,7 @@ The language set on the device
 
 The language code set on the device
 
-## Switch
+### Switch
 
 ![image42](https://user-images.githubusercontent.com/1649922/188459910-584b6d10-6212-40b6-b87b-ce7a5319e819.png)
 
@@ -146,7 +145,7 @@ Each Switch includes a default test and the ability to add another test. The tes
 Switches have an Orange line to help when building the podcast.
 
 
-## Test
+### Test
 
 ![image13](https://user-images.githubusercontent.com/1649922/188460216-e689ed68-d66b-49c6-89cf-017704b92035.png)
 
@@ -159,7 +158,7 @@ Each test is defined and used in conjunction with the switch element; you can de
 Further information about the tests are below in the information box section.
 
 
-## Parallel
+### Parallel
 
 ![image30](https://user-images.githubusercontent.com/1649922/188460467-c29d0e33-68e1-4448-a0cc-11a23868eb54.png)
 
@@ -176,7 +175,7 @@ Parallels, as the name suggests, allow multiple elements to be played at the sam
 Parallels have a purple line to help when building the podcast.
 
 
-## Pause
+### Pause
 ![image21](https://user-images.githubusercontent.com/1649922/188460765-bb7b8d4c-9ea4-4297-8cba-36bcd0d02cbb.png)
 
 _Pause elements with zero and 0.5 seconds specified_
@@ -184,7 +183,7 @@ _Pause elements with zero and 0.5 seconds specified_
 Creates a Pause element on the graph, allowing the user to specify a delay till the next element is played. Similar to the Audio element Start At, but can be applied to every other element. Time is specified in seconds. 
 
 
-## Vibrate
+### Vibrate
 ![image16](https://user-images.githubusercontent.com/1649922/188460889-19000045-49d3-4775-aeb8-222e3ce6293e.png)
 
 _Vibrate elements with zero and 1 second specified_
@@ -193,18 +192,18 @@ Creates a Vibrate element on the graph, allowing the user to specify the mobile 
 
 It is a good idea to keep use of this for key moments and not annoy your listeners with long vibrations of more than 2 seconds.
 
-# Info Box
+## Info Box
 
 ![image33](https://user-images.githubusercontent.com/1649922/188464223-f5c120bd-c800-4f81-a869-01857822acc6.jpg)
 
 _The default information box_
 
 
-## Info
+### Info
 The default tab contains information about tutorials, where to download the Adaptive Podcasting Application, and other information.
 
 
-## Tests
+### Tests
 
 ![image13](https://user-images.githubusercontent.com/1649922/188464762-fc5b1df9-5318-4585-b6ff-e303801c20d7.png)
 
@@ -265,7 +264,7 @@ The player will read from top to bottom, but as it's inside a switch element wil
 
 _A switch element demonstrating the importance of ordering_
 
-## Previewer Values
+### Previewer Values
 ![image24](https://user-images.githubusercontent.com/1649922/188466195-51ffbf3a-a620-421b-b192-65630bdddee4.jpg)
 
 _The preview values attributes housed in the previewer values tab in the info box_
@@ -350,7 +349,7 @@ The language set on the device in full
 The language code set on the device
 
 
-## Manifest (podcast metadata)
+### Manifest (podcast metadata)
 
 ![image27](https://user-images.githubusercontent.com/1649922/188466573-df749652-dd27-48cf-924b-ca7762ccae3c.jpg)
 
@@ -368,7 +367,7 @@ _Example of how the podcast title, credits and image is used in the player app_
 
 All items are optional including the podcast title, but it is good practice to name the podcast otherwise you will end up with zip.zip when saving the podcasts.
 
-## Upload file
+### Upload file
 
 ![image35](https://user-images.githubusercontent.com/1649922/188466869-adadda7f-47ba-4ebd-b626-61943b1a2450.jpg)
 
