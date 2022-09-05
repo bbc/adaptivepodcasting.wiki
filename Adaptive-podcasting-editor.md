@@ -67,15 +67,12 @@ Sensor value will read out the data of the sensor/data source using the text to 
 
 
 * light sensor (light/dark)
-
 The status of the light sensor
 
 * Date (dd/mm/yyyy)
-
 The current date
 
 * Time (hh:mm)
-
 The current time
 
 * Proximity (near/far)
