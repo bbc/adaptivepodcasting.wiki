@@ -4,13 +4,13 @@ Access to the Community is completely optional but worth joining for updates on 
 
 ## [Connected Studio MakerBox](https://makerbox-discourse.tools.bbc.co.uk/)
 
-![image8](https://user-images.githubusercontent.com/1649922/188481638-0fc291fd-3924-4e4c-b98c-e81f595dab30.png)
+![BBC Connected Studio MakerBox](https://user-images.githubusercontent.com/1649922/188481638-0fc291fd-3924-4e4c-b98c-e81f595dab30.png)
 
 BBC R&D’s community of makers and creators, complete with the editor and many other digital storytelling tools to experiment with. The MakerBox community is an online forum for discussing the MakerBox tools and the latest developments and excitements in digital storytelling. The community is open to all over 16 and you can request access on the [community home page](https://makerbox-discourse.tools.bbc.co.uk/login.html).
 
 
 ## [Storytellers United](https://storytellers.link)
 
-![image45](https://user-images.githubusercontent.com/1649922/188481794-f061f123-e62d-4731-bc14-fe50d23194c8.png)
+![Storytellers United](https://user-images.githubusercontent.com/1649922/188481794-f061f123-e62d-4731-bc14-fe50d23194c8.png)
 
 International community of creators working on advancing the state of storytelling across the internet. #Adaptivepodcasting is where to start. [Request an invite to gain access](https://storytellers.link/invite).
