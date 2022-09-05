@@ -4,6 +4,7 @@
 
 To learn more about Adaptive podcasting, please check the BBC R&D blog post and [BBC R&D project research page ](https://www.bbc.co.uk/rd/projects/perceptive-radio). 
 
-All content is for educational purposes only
+All content is for educational purposes and correct as of Sept 2022.
+Updated versions can be found [here on google docs.](https://docs.google.com/document/d/15RRjzNzmUizUYOFY65Xq1EMd3BGrkFysY7Qur-VPm8Q/edit?usp=sharing).
 
 https://github.com/bbc/adaptivepodcasting.github.io
