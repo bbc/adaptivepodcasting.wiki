@@ -1,4 +1,4 @@
-## User Interface/GUI 
+# User Interface/GUI 
 
 ![image52](https://user-images.githubusercontent.com/1649922/188456294-6220b6b9-b23b-4eaa-b437-ecf054c969c7.png)
 _Adaptive podcasting editor, default screen_
@@ -67,23 +67,24 @@ Sensor value will read out the data of the sensor/data source using the text to 
 
 
 * light sensor (light/dark)
+
 The status of the light sensor
 
 * Date (dd/mm/yyyy)
+
 The current date
 
 * Time (hh:mm)
+
 The current time
 
 * Proximity (near/far)
 
 Is the proximity sensor near or far from an item
 
-
 * User Contacts (1-1000000)
 
 How many contacts you have stored on the device
-
 
 * Battery (0-100%)
 
@@ -192,3 +193,187 @@ Creates a Vibrate element on the graph, allowing the user to specify the mobile 
 
 It is a good idea to keep use of this for key moments and not annoy your listeners with long vibrations of more than 2 seconds.
 
+# Info Box
+
+![image33](https://user-images.githubusercontent.com/1649922/188464223-f5c120bd-c800-4f81-a869-01857822acc6.jpg)
+
+_The default information box_
+
+
+## Info
+The default tab contains information about tutorials, where to download the Adaptive Podcasting Application, and other information.
+
+
+## Tests
+
+![image13](https://user-images.githubusercontent.com/1649922/188464762-fc5b1df9-5318-4585-b6ff-e303801c20d7.png)
+
+_The tests attributes housed in the tests tab inside the info box_
+
+Each test is defined and used injunction, with the switch element, you can define as many as you wish and not all of them have to be used. This can be useful as a library of tests for different podcasts.
+
+Creating a Test requires a Test name. Any alphanumeric characters can be used including spaces.
+
+![image28](https://user-images.githubusercontent.com/1649922/188464396-a4f30638-da04-467c-8893-3773f259421b.jpg)
+
+_The different attributes which can be applied in a test_
+
+
+Next step is to choose the condition for the test.
+Either
+
+* Light
+* Time
+* Date
+* Proximity
+* User_Contacts
+* Battery
+* User_Location
+* Headphones
+* Device_Mode
+* Media_Volume
+* User_Location
+
+More is available outside the editor and can be written via the merchant system.
+
+Each of the conditions have a number of attributes which you see when hovering over the question marks.
+
+For example, above I wrote a test called - Night time, which happens if the TIME data sensor is Of-Day is Night (Android splits the day into Morning, Afternoon, Evening and Night).
+
+It is also possible to enter multiple values in certain conditions, using a slash.
+
+Using the example above
+
+Late time, which happens if the TIME data sensor is Of-Day is Evening/Night
+Or even Not morning time, which happens if the TIME data sensor is Of-Day is Afternoon/Evening/Night.
+
+![image58](https://user-images.githubusercontent.com/1649922/188465308-888a1a86-1984-4c32-8dd8-4089b516101b.png)
+
+_A test example with the test attributes in the info box_
+
+However it would be easier or neater to write a test for Morning, then take advantage of the default path for every other condition.
+
+![image20](https://user-images.githubusercontent.com/1649922/188465627-c1ecd40d-c8b3-4576-b33d-66befa502e49.png)
+
+_A test example using the default option to remove the complexity of tests_
+
+The order of the switch is important.
+
+The player will read from top to bottom, but as it's inside a switch element will only use the top one if the condition of summer is correct. Likewise, the player will play the first autumn one from the top if that is the correct condition. With defaults, it will use the top default if none of the tests are correct.
+
+![image34](https://user-images.githubusercontent.com/1649922/188465833-c21f8cb7-33d7-49d0-8e72-ef36d8cd42a2.png)
+
+_A switch element demonstrating the importance of ordering_
+
+## Previewer Values
+![image24](https://user-images.githubusercontent.com/1649922/188466195-51ffbf3a-a620-421b-b192-65630bdddee4.jpg)
+
+_The preview values attributes housed in the previewer values tab in the info box_
+
+
+The Previewer Values tab is used to emulate how the podcast will act on a mobile device. We call them fake phone values.
+
+
+You can change and emulate these sensors & data.
+
+The mobile application/player can do a lot more but the main ones are emulated in the web editor below.
+
+
+* light sensor (light/dark)
+
+Usually used to understand forf ambient brightness and change the backlight of the phone
+
+
+* Date (dd/mm/yyyy)
+
+The current date or to change to any other date for testing purposes
+
+
+* Time (hh:mm)
+
+The current time or to change to any other date for testing purposes
+
+
+* Proximity (near/far)
+
+Usually used to understand if the phone is next to a person's face or out in the open
+
+
+* User Contacts (1-1000000)
+
+How many contacts you have stored on the device
+
+
+* Battery (0-100%)
+
+The current battery level of the device
+
+
+* City (city/town)
+
+The city or nearest town
+
+ 
+
+* Country (country)
+
+The country the device is in
+
+
+* Battery charging (No charge, USB, mains or wireless charge)
+
+Battery charging method being used to change the device
+
+
+* Headphones plugged in (plugged in or not)
+
+Are the headphones plugged into the device or not. Less useful now more devices use bluetooth.
+
+
+* Device mode (normal, silent, vibrate)
+
+Uses the phone profiles as a data source: can rely on the 3 main ones on all devices.
+
+
+* Media Volume (0-100%)
+
+The volume level set on the device currently
+
+
+* User Language Name (Language ISO name)
+
+The language set on the device in full
+
+
+* User Language Code (ISO 639-1)
+
+The language code set on the device
+
+
+## Manifest (podcast metadata)
+
+![image27](https://user-images.githubusercontent.com/1649922/188466573-df749652-dd27-48cf-924b-ca7762ccae3c.jpg)
+
+_The podcast title, credits, and image attributes housed in the manifest tab in the info box_
+
+The Manifest is the metadata about the podcast you are creating. Here you can add a podcast title, a square image, and credits.
+
+Images are automatically resized to large (over 500px squared), medium (500px squared) and small (250px squared).
+
+The podcast title is used for the podcast zip file and title in the created metadata/json file. Credits are also added to the same file, which is shown here.
+
+![image41](https://user-images.githubusercontent.com/1649922/188466711-67531863-5a3d-4ddf-95b3-942ce3bce64c.jpg)
+
+_Example of how the podcast title, credits and image is used in the player app_
+
+All items are optional including the podcast title, but it is good practice to name the podcast otherwise you will end up with zip.zip when saving the podcasts.
+
+## Upload file
+
+![image35](https://user-images.githubusercontent.com/1649922/188466869-adadda7f-47ba-4ebd-b626-61943b1a2450.jpg)
+
+_The Upload File option housed in the upload file tab in the info box_
+
+The Upload File tab allows you to load a podcast zip file into the editor. You can only upload podcasts created with the editor and only one at a time. If you need to load more, you can open another tab in the browser.
+
+Depending on the size of the podcast zip file and speed of the machine, it may take up to 20 seconds to load and display.
