@@ -2,7 +2,7 @@
 
 ## Sharing Zip/Podcast files
 
-![image31](https://user-images.githubusercontent.com/1649922/188499831-4806c578-e691-4888-9c08-4f366a96e3d9.png)!
+![Sharing adaptive podcasts directly](https://user-images.githubusercontent.com/1649922/188499831-4806c578-e691-4888-9c08-4f366a96e3d9.png)!
 
 The zip files which are created in the editor can be shared via email, instant messaging, links, etc. Care should be taken when sharing due to the nature of compressed files as most services will restrict zip files due to the possibility of malicious use.
 
@@ -26,7 +26,7 @@ There are many tutorials on how to write them and services which can manage it f
 
 This can be changed per device using the preference menu and modifying the RSS feed link.
 
-![image23](https://user-images.githubusercontent.com/1649922/188499830-b41cf3da-f8d7-47df-aae4-a05cc47fe45b.png)!
+![Sharing adaptive podcasts via RSS](https://user-images.githubusercontent.com/1649922/188499830-b41cf3da-f8d7-47df-aae4-a05cc47fe45b.png)!
 
 New listeners will also need to modify the RSS feed in the player app to subscribe to your podcast.
 
