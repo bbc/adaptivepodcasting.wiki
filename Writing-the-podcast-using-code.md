@@ -15,9 +15,8 @@ We have made that transition from the editor to the code easy by exposing the SM
 Unzipping the podcast/zip file will reveal all the files including the smil.xml, manifest.json and editorFile.json.
 
 
-![image4](https://user-images.githubusercontent.com/1649922/188482272-1efc7871-80f7-4fb7-a00c-08e5e725082a.png)
+![The unzipped podcast zip file](https://user-images.githubusercontent.com/1649922/188482272-1efc7871-80f7-4fb7-a00c-08e5e725082a.png)
 
-_The unzipped podcast zip file_
 
 ### The AUDIO folder
 This is where all the audio files are stored.
@@ -157,9 +156,7 @@ For example the JSON for Adaptive Summer Mindcast looks like this
 
 The results can be seen clearly once the attributes are opened on the player app.
 
-![image6](https://user-images.githubusercontent.com/1649922/188482590-05807b58-daf0-4d78-89f9-a167c5f40c87.jpg)
-
-_The metadata from the JSON as seen in the player app_
+![The metadata from the JSON as seen in the player app](https://user-images.githubusercontent.com/1649922/188482590-05807b58-daf0-4d78-89f9-a167c5f40c87.jpg)
 
 
 All the JSON file attributes are all optional but recommended, otherwise you will end up with a blank podcast. The JSON file must be valid or the player will not open the podcast, [online services do exist](https://www.freeformatter.com/json-validator.html) but most code editors will do the check for you.
@@ -174,14 +171,13 @@ Note: the podcast description comes from the RSS feed, not the JSON file.
 
 # Podcast/SMIL syntax (smil.xml)
 
-SMIL Lite is a simplified implementation of the [W3C SMIL (Synchronized Multimedia Integration Language) specification.](https://www.google.com/url?q=https://www.w3.org/TR/smil/&sa=D&source=editors&ust=1662386535266847&usg=AOvVaw2Nr6jytOmkpbEK42nCyb3F)
+SMIL Lite is a simplified implementation of the [W3C SMIL (Synchronized Multimedia Integration Language) specification.](https://www.w3.org/TR/smil/)
 
 It is the language we use to script perceptive media narratives and coordinate playback of separate audio and TTS speech objects which can change depending on arbitrary injected data.
 
 ## ```<head>``` Element
-![image50](https://user-images.githubusercontent.com/1649922/188483055-4f1838a2-eaed-4b12-882b-7440ce72dea6.png)
+![The head element in XML code](https://user-images.githubusercontent.com/1649922/188483055-4f1838a2-eaed-4b12-882b-7440ce72dea6.png)
 
-_The head element in XML code_
 
 Custom Tests
 Custom tests are a means of making editorial decisions dynamically as a result of data returned from Data Merchants (arbitrary sources of data on the user's device).
@@ -227,9 +223,8 @@ Some data merchants can return "null". This should be considered when integratin
 
 ## ```<body>``` Element
 
-![image22](https://user-images.githubusercontent.com/1649922/188483316-23c2b07c-44d8-428c-8279-2f8373d0d98f.png)
+![The body element in XML code](https://user-images.githubusercontent.com/1649922/188483316-23c2b07c-44d8-428c-8279-2f8373d0d98f.png)
 
-_The body element in XML code_
 
 ### Sequences
 Elements defined within <seq></seq> elements will be played, as the name suggests, in sequence - one after the other.
