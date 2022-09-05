@@ -352,3 +352,165 @@ The above will result in: "Hello, your name is [user's full name]. How is your d
 ### Vibrate
 Will vibrate the phone for a set amount of time, please use carefully and sparingly!
 ```<Vibrate></Vibrate>``` Defines a vibration. Define duration of the vibrate like by using the duration attribute. ```<vibrate duration="2.0">``` to vibrate for 2 seconds.
+
+
+## Custom Attributes/Data Merchants
+
+These are data sources which are referenceable in the SMIL code using the adaptive podcasting data merchant system. It is possible to create your own Data Merchant to extend the sensors and functionality available to SMIL files.
+Once the code base is open source, details will be available.
+
+### Else
+relatedMerchant= "ELSE"
+
+Will always return ‘else’
+
+### Proximity
+relatedMerchant= "PROXIMITY"
+
+Returns
+* near
+* far
+
+
+
+### Contacts
+relatedMerchant= "USER_CONTACTS"
+
+Returns integer of contacts
+
+### Battery
+relatedMerchant = "BATTERY"
+
+relatedAction = “coarse” 
+* charging
+* high
+* medium
+* low
+
+relatedAction= “chargingMethod”
+Returns
+* USB charging
+* mains charging
+* wireless charging
+
+relatedAction= “”
+Returns battery percentage (eg 94%)
+
+### Light Sensor
+relatedMerchant= “LIGHT”
+
+Returns
+* dark
+* light
+
+### Device Language
+relatedMerchant= “USER_LANGUAGE”
+
+relatedAction = “language_name”
+Returns language set on the device (eg English)
+
+relatedAction = “language_code”
+Returns language code on the device (eg en_gb)
+
+### Date
+relatedMerchant = “DATE”
+
+relatedAction = “day”
+Returns
+* monday
+* tuesday
+* wednesday
+* thursday
+* friday
+* saturday
+* sunday
+
+relatedAction = “month”
+Returns
+* january
+* february
+* march
+* april
+* may
+* june
+* july
+* august
+* september
+* october
+* november
+* december
+
+relatedAction = “season”
+Returns
+* spring
+* summer
+* autumn
+* winter
+
+relatedAction = “year”
+Returns year (eg 2021)
+
+relatedAction = “date”
+Returns day of the month (eg 31)
+
+
+### Time
+relatedMerchant = “TIME”
+
+relatedAction = “ofDay”
+Returns
+* morning
+* afternoon
+* evening
+* night
+
+relatedAction = “hours”
+Returns hours (eg 21)
+
+relatedAction = “minutes”
+Returns minutes (eg 46)
+
+relatedAction = “”
+Returns time (eg 21 46)
+
+### Location
+Currently on some older devices another app has to have the location first, so this function only works if the user has opened said app (e.g. google maps) and let that have their location before opening the Adaptive Podcasting app 
+
+relatedMerchant = “USER_LOCATION”
+
+relatedAction = “city”
+Returns
+City (eg Manchester)
+null (if location is turned off or can’t be found)
+
+relatedAction = “”
+	Returns
+Country (eg UK)
+null (if location is turned off or can’t be found)
+
+### Headphones
+relatedMerchant = “HEADPHONES”
+
+Returns:
+* headphones
+* no headphones
+
+### Device mode
+relatedMerchant = “DEVICE_MODE”
+
+Returns:
+* Normal
+* Vibrate
+* Silent
+
+### Media Volume
+relatedMerchant = “MEDIA_VOLUME”
+
+relatedAction = “coarse”
+Returns:
+* low
+* medium
+* high
+
+relatedAction = “”
+Returns volume percentage (eg 80 %)
