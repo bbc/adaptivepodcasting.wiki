@@ -6,12 +6,10 @@ Each element exists within its own timeline when inside a structure element like
 
 Below we can see a sequence with a parallel inside.
 
-![image10](https://user-images.githubusercontent.com/1649922/188498463-a60a0698-273f-463a-b1bf-9fc120df4cce.png)
-SMIL demonstration From the W3C
+![SMIL demonstration From the W3C](https://user-images.githubusercontent.com/1649922/188498463-a60a0698-273f-463a-b1bf-9fc120df4cce.png)
 
 
-![image44](https://user-images.githubusercontent.com/1649922/188498503-86b944f7-1dab-4030-8f86-4c23323368e1.png)
-Our copy in the editor
+![Our copy in the editor](https://user-images.githubusercontent.com/1649922/188498503-86b944f7-1dab-4030-8f86-4c23323368e1.png)
 
 
 Each element or object has its own timeline independent of each other but, once nested, shares the timeline of the outer container.
