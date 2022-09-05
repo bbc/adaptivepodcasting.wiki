@@ -1,7 +1,7 @@
 # User Interface/GUI 
 
-![image52](https://user-images.githubusercontent.com/1649922/188456294-6220b6b9-b23b-4eaa-b437-ecf054c969c7.png)
-_Adaptive podcasting editor, default screen_
+![Adaptive podcasting editor - default screen](https://user-images.githubusercontent.com/1649922/188456294-6220b6b9-b23b-4eaa-b437-ecf054c969c7.png)
+
 
 The interface for the podcast web editor is a drag & drop node interface. There are 2 main elements, the floating information box, which can be moved around, and the buttons on the left which stay fixed on the top left always. The flow of the player is from left to right, with the leftmost element played first before anything else.
 
@@ -15,16 +15,12 @@ The canvas can become messy when removing a lot of elements and may leave old li
 
 ## Buttons on the left
 
-![image15](https://user-images.githubusercontent.com/1649922/188457243-385e3bb2-cba3-4765-913e-79b0f357545d.jpg)
-
-_Adaptive podcasting editor buttons and info box_
+![Adaptive podcasting editor buttons and info box](https://user-images.githubusercontent.com/1649922/188457243-385e3bb2-cba3-4765-913e-79b0f357545d.jpg)
 
 ### Preview File
 Previews the current podcast in the editor, if valid and complete
 
-![image25](https://user-images.githubusercontent.com/1649922/188458054-626141cb-301d-47cd-996b-7ddd8d658344.png)
-
-_Looking at the preview options in the editor_
+![Looking at the preview options in the editor](https://user-images.githubusercontent.com/1649922/188458054-626141cb-301d-47cd-996b-7ddd8d658344.png)
 
 ### Skip Element
 When the editor is playing the created podcast, an option to skip the playing element(s) will become available under the stop preview.
@@ -36,9 +32,7 @@ Creates a podcast/zip file to the download folder of the host machine. Acts like
 
 ### Audio
 
-![image29](https://user-images.githubusercontent.com/1649922/188458602-4032d1e4-5424-45dd-82cd-9cc02931c2a7.png)
-
-_The standard audio element with its advanced attributes_
+![The standard audio element with its advanced attributes](https://user-images.githubusercontent.com/1649922/188458602-4032d1e4-5424-45dd-82cd-9cc02931c2a7.png)
 
 Creates an audio element on the graph, allowing the user to select an audio file (mp3, ogg, wav, aiff, opus, m4a). There are two optional attributes.
 
@@ -48,9 +42,7 @@ Duration: Specifies how long the audio file added should play for. This is denot
 
 ### Text To Speech
 
-![image18](https://user-images.githubusercontent.com/1649922/188458984-5a2dd404-48e7-4f99-9a2c-2d3af87f2f10.png)
-
-_The text to speech element without and with text_
+![The text to speech element without and with text](https://user-images.githubusercontent.com/1649922/188458984-5a2dd404-48e7-4f99-9a2c-2d3af87f2f10.png)
 
 Creates an Text To Speech element on the graph, allowing the user to write freeform text into the podcast, which will be spoken by the player/mobile.
 
@@ -58,10 +50,7 @@ It is recommended to think of each element as everything you would add before a 
 
 ### Sensor Value
 
-![image53](https://user-images.githubusercontent.com/1649922/188459322-dc7886c6-d596-4dd1-bd90-1d0c25945e97.png)
-
-_The sensor value element with its different options_
-
+![The sensor value element with its different options](https://user-images.githubusercontent.com/1649922/188459322-dc7886c6-d596-4dd1-bd90-1d0c25945e97.png)
 
 Sensor value will read out the data of the sensor/data source using the text to speech engine. All of these are set in the previewer values in the web editor, but change to the device in the Android app/player.
 
@@ -131,9 +120,7 @@ The language code set on the device
 
 ### Switch
 
-![image42](https://user-images.githubusercontent.com/1649922/188459910-584b6d10-6212-40b6-b87b-ce7a5319e819.png)
-
-_The switch element with the test option exposed_
+![The switch element with the test option exposed](https://user-images.githubusercontent.com/1649922/188459910-584b6d10-6212-40b6-b87b-ce7a5319e819.png)
 
 
 Creates a Switch start and end element on the graph (The starting element will include the red (x) and the end one will sit underneath the starting one). It is important to keep them paired as podcasts get more complex.
@@ -147,9 +134,7 @@ Switches have an Orange line to help when building the podcast.
 
 ### Test
 
-![image13](https://user-images.githubusercontent.com/1649922/188460216-e689ed68-d66b-49c6-89cf-017704b92035.png)
-
-_The tests attributes housed in the tests tab inside the info box_
+![The tests attributes housed in the tests tab inside the info box](https://user-images.githubusercontent.com/1649922/188460216-e689ed68-d66b-49c6-89cf-017704b92035.png)
 
 Tests are controlled in the information box.
 
@@ -160,9 +145,7 @@ Further information about the tests are below in the information box section.
 
 ### Parallel
 
-![image30](https://user-images.githubusercontent.com/1649922/188460467-c29d0e33-68e1-4448-a0cc-11a23868eb54.png)
-
-_A couple of examples of using the parallel element_
+![A couple of examples of using the parallel element](https://user-images.githubusercontent.com/1649922/188460467-c29d0e33-68e1-4448-a0cc-11a23868eb54.png)
 
 
 The Parallel element provides the ability to layer other elements such as audio on top of each other.
@@ -176,17 +159,14 @@ Parallels have a purple line to help when building the podcast.
 
 
 ### Pause
-![image21](https://user-images.githubusercontent.com/1649922/188460765-bb7b8d4c-9ea4-4297-8cba-36bcd0d02cbb.png)
-
-_Pause elements with zero and 0.5 seconds specified_
+![Pause elements with zero and 0.5 seconds specified](https://user-images.githubusercontent.com/1649922/188460765-bb7b8d4c-9ea4-4297-8cba-36bcd0d02cbb.png)
 
 Creates a Pause element on the graph, allowing the user to specify a delay till the next element is played. Similar to the Audio element Start At, but can be applied to every other element. Time is specified in seconds. 
 
 
 ### Vibrate
-![image16](https://user-images.githubusercontent.com/1649922/188460889-19000045-49d3-4775-aeb8-222e3ce6293e.png)
+![Vibrate elements with zero and 1 second specified](https://user-images.githubusercontent.com/1649922/188460889-19000045-49d3-4775-aeb8-222e3ce6293e.png)
 
-_Vibrate elements with zero and 1 second specified_
 
 Creates a Vibrate element on the graph, allowing the user to specify the mobile app to vibrate a set number of seconds. This will be ignored in the web editor previewer. Time is specified in seconds
 
@@ -194,9 +174,7 @@ It is a good idea to keep use of this for key moments and not annoy your listene
 
 ## Info Box
 
-![image33](https://user-images.githubusercontent.com/1649922/188464223-f5c120bd-c800-4f81-a869-01857822acc6.jpg)
-
-_The default information box_
+![The default information box](https://user-images.githubusercontent.com/1649922/188464223-f5c120bd-c800-4f81-a869-01857822acc6.jpg)
 
 
 ### Info
@@ -205,17 +183,14 @@ The default tab contains information about tutorials, where to download the Adap
 
 ### Tests
 
-![image13](https://user-images.githubusercontent.com/1649922/188464762-fc5b1df9-5318-4585-b6ff-e303801c20d7.png)
+![The tests attributes housed in the tests tab inside the info box](https://user-images.githubusercontent.com/1649922/188464762-fc5b1df9-5318-4585-b6ff-e303801c20d7.png)
 
-_The tests attributes housed in the tests tab inside the info box_
 
 Each test is defined and used injunction, with the switch element, you can define as many as you wish and not all of them have to be used. This can be useful as a library of tests for different podcasts.
 
 Creating a Test requires a Test name. Any alphanumeric characters can be used including spaces.
 
-![image28](https://user-images.githubusercontent.com/1649922/188464396-a4f30638-da04-467c-8893-3773f259421b.jpg)
-
-_The different attributes which can be applied in a test_
+![The different attributes which can be applied in a test](https://user-images.githubusercontent.com/1649922/188464396-a4f30638-da04-467c-8893-3773f259421b.jpg)
 
 
 Next step is to choose the condition for the test.
@@ -246,28 +221,21 @@ Using the example above
 Late time, which happens if the TIME data sensor is Of-Day is Evening/Night
 Or even Not morning time, which happens if the TIME data sensor is Of-Day is Afternoon/Evening/Night.
 
-![image58](https://user-images.githubusercontent.com/1649922/188465308-888a1a86-1984-4c32-8dd8-4089b516101b.png)
-
-_A test example with the test attributes in the info box_
+![A test example with the test attributes in the info box](https://user-images.githubusercontent.com/1649922/188465308-888a1a86-1984-4c32-8dd8-4089b516101b.png)
 
 However it would be easier or neater to write a test for Morning, then take advantage of the default path for every other condition.
 
-![image20](https://user-images.githubusercontent.com/1649922/188465627-c1ecd40d-c8b3-4576-b33d-66befa502e49.png)
-
-_A test example using the default option to remove the complexity of tests_
+![A test example using the default option to remove the complexity of tests](https://user-images.githubusercontent.com/1649922/188465627-c1ecd40d-c8b3-4576-b33d-66befa502e49.png)
 
 The order of the switch is important.
 
 The player will read from top to bottom, but as it's inside a switch element will only use the top one if the condition of summer is correct. Likewise, the player will play the first autumn one from the top if that is the correct condition. With defaults, it will use the top default if none of the tests are correct.
 
-![image34](https://user-images.githubusercontent.com/1649922/188465833-c21f8cb7-33d7-49d0-8e72-ef36d8cd42a2.png)
+![A switch element demonstrating the importance of ordering](https://user-images.githubusercontent.com/1649922/188465833-c21f8cb7-33d7-49d0-8e72-ef36d8cd42a2.png)
 
-_A switch element demonstrating the importance of ordering_
 
 ### Previewer Values
-![image24](https://user-images.githubusercontent.com/1649922/188466195-51ffbf3a-a620-421b-b192-65630bdddee4.jpg)
-
-_The preview values attributes housed in the previewer values tab in the info box_
+![The preview values attributes housed in the previewer values tab in the info box](https://user-images.githubusercontent.com/1649922/188466195-51ffbf3a-a620-421b-b192-65630bdddee4.jpg)
 
 
 The Previewer Values tab is used to emulate how the podcast will act on a mobile device. We call them fake phone values.
@@ -280,7 +248,7 @@ The mobile application/player can do a lot more but the main ones are emulated i
 
 * light sensor (light/dark)
 
-Usually used to understand forf ambient brightness and change the backlight of the phone
+Usually used to understand ambient brightness and change the backlight of the phone
 
 
 * Date (dd/mm/yyyy)
@@ -351,9 +319,9 @@ The language code set on the device
 
 ### Manifest (podcast metadata)
 
-![image27](https://user-images.githubusercontent.com/1649922/188466573-df749652-dd27-48cf-924b-ca7762ccae3c.jpg)
+![The podcast title, credits, and image attributes housed in the manifest tab in the info box
+](https://user-images.githubusercontent.com/1649922/188466573-df749652-dd27-48cf-924b-ca7762ccae3c.jpg)
 
-_The podcast title, credits, and image attributes housed in the manifest tab in the info box_
 
 The Manifest is the metadata about the podcast you are creating. Here you can add a podcast title, a square image, and credits.
 
@@ -361,17 +329,14 @@ Images are automatically resized to large (over 500px squared), medium (500px sq
 
 The podcast title is used for the podcast zip file and title in the created metadata/json file. Credits are also added to the same file, which is shown here.
 
-![image41](https://user-images.githubusercontent.com/1649922/188466711-67531863-5a3d-4ddf-95b3-942ce3bce64c.jpg)
-
-_Example of how the podcast title, credits and image is used in the player app_
+![Example of how the podcast title, credits and image is used in the player app](https://user-images.githubusercontent.com/1649922/188466711-67531863-5a3d-4ddf-95b3-942ce3bce64c.jpg)
 
 All items are optional including the podcast title, but it is good practice to name the podcast otherwise you will end up with zip.zip when saving the podcasts.
 
 ### Upload file
 
-![image35](https://user-images.githubusercontent.com/1649922/188466869-adadda7f-47ba-4ebd-b626-61943b1a2450.jpg)
+![The Upload File option housed in the upload file tab in the info box](https://user-images.githubusercontent.com/1649922/188466869-adadda7f-47ba-4ebd-b626-61943b1a2450.jpg)
 
-_The Upload File option housed in the upload file tab in the info box_
 
 The Upload File tab allows you to load a podcast zip file into the editor. You can only upload podcasts created with the editor and only one at a time. If you need to load more, you can open another tab in the browser.
 
