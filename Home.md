@@ -39,4 +39,3 @@ Updated versions can be found [here on google docs.](https://docs.google.com/doc
 
 > The reason why SMIL is used for Adaptive podcasting
 
----
