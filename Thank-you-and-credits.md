@@ -40,6 +40,7 @@ Adaptive podcasting would not have happen if it was not for the support of these
 * Sarah Glenister
 * Nick Hanson
 * Jon Francombe
+* Bill Thompson
 * Sarah Mines
 * Roy Rodenhaeuser
 * Kate Reid
