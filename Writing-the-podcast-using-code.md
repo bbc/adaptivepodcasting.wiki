@@ -1,3 +1,5 @@
+![Adaptive Podcasts unzipped](https://user-images.githubusercontent.com/1649922/188642690-0e9863b5-b7b3-4fdf-b5d7-972255ebc8a5.png)
+
 The web editor is a good tool which will get you going quickly with Adaptive podcasting, but doesn’t include everything the Adaptive podcasting player/app can do. The editor is made for beginners to intermediate creators.
 
 
