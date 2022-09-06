@@ -2,7 +2,7 @@ The  Adaptive Podcasting editor and player app are completely new and experiment
 
 Access to the Community is completely optional but worth joining for updates on the project (including the final open sourcing of both the web editor and player app) and to be inspired by what others create and do.
 
-## [Connected Studio MakerBox](https://makerbox-discourse.tools.bbc.co.uk/)
+## [Connected Studio MakerBox](https://www.bbc.co.uk/makerbox/tools/adaptive-podcasting)
 
 ![BBC Connected Studio MakerBox](https://user-images.githubusercontent.com/1649922/188481638-0fc291fd-3924-4e4c-b98c-e81f595dab30.png)
 
