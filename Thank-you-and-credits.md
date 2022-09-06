@@ -1,6 +1,6 @@
 # People who collaborated on Adaptive Podcasting
 
-Adaptive podcasting would not have happen if it was not for the support of these people
+Adaptive podcasting would not have happen if it was not for the support and collaboration of these people
 
 (in no particular order)
 * Rebecca Stagg
