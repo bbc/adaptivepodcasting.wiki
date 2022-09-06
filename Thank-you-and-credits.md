@@ -18,6 +18,8 @@ Adaptive podcasting would not have happen if it was not for the support of these
 * Helene Waters
 * Samantha Chadwick
 * Penny Hay
+* Adrian Gradinar
+* Paul Coluton
 * Jonathan Dovey
 * Joseph Amoah
 * Phil Stenton
@@ -40,12 +42,11 @@ Adaptive podcasting would not have happen if it was not for the support of these
 * Jon Francombe
 * Sarah Mines
 * Roy Rodenhaeuser
-* Ido Azil
 * Kate Reid
 * Kevin Mackay
 * Kate Pullinger
 * Stephen Jolly
+* Ido Azil
 * Richard Bell
-
 
 # History of adaptive podcasting
