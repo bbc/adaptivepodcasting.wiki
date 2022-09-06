@@ -39,3 +39,4 @@ Updated versions can be found [here on google docs.](https://docs.google.com/doc
 
 > The reason why SMIL is used for Adaptive podcasting
 
+* [Credits](https://github.com/bbc/adaptivepodcasting.github.io/wiki/Thank-you-and-credits)
