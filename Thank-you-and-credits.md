@@ -48,5 +48,3 @@ Adaptive podcasting would not have happen if it was not for the support of these
 * Stephen Jolly
 * Ido Azil
 * Richard Bell
-
-# History of adaptive podcasting
