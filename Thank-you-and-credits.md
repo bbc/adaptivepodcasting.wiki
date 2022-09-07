@@ -18,6 +18,7 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Helene Waters
 * Samantha Chadwick
 * Penny Hay
+* Jonathan Hook
 * Adrian Gradinar
 * Paul Coluton
 * Jonathan Dovey
@@ -27,6 +28,7 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Monica Maghami
 * Abigail Thomson
 * Benedict Moore
+* Marian Ursu
 * Roxann Asquith
 * Alex Stone
 * James Cook
@@ -34,6 +36,7 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Bronnie McCarthy
 * Kofi Sekyere
 * Roxana Vilk
+* Alana Boles
 * Kamara Bennett
 * Kevin Mulholland
 * Adam Fowler
