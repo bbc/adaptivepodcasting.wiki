@@ -47,6 +47,7 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Sarah Mines
 * Roy Rodenhaeuser
 * Kate Reid
+* Chris Pike
 * Kevin Mackay
 * Kate Pullinger
 * Stephen Jolly
