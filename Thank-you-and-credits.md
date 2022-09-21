@@ -37,10 +37,12 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Kofi Sekyere
 * Roxana Vilk
 * Alana Boles
+* Andy Conroy
 * Kamara Bennett
 * Kevin Mulholland
 * Adam Fowler
 * Sarah Glenister
+* Andy Brown
 * Nick Hanson
 * Jon Francombe
 * Bill Thompson
