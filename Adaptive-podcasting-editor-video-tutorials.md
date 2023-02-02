@@ -29,10 +29,10 @@
 ## Downloadable editor demos to try:
 We have created a number of podcasts which can be downloaded and loaded into the editor. These can be used for educational purposes only.
 
-* Is Santa on the Way? - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Is-Santa-on-the-way_AP-editor.zip
+* Is Santa on the Way? - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Is-Santa-on-the-way_AP-editor.zip | 1.4 MB
 
-* The Mindcast Introduction - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/The-mindcast-introduction-AP-editor.zip
+* The Mindcast Introduction - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/The-mindcast-introduction-AP-editor.zip | 4.3 MB
 
-* Real time test - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Real-time-test.zip
+* Real time test - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Real-time-test.zip | 11.6 MB
 
-* Long real time test - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Real-time-long-test.zip
+* Long real time test - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Real-time-long-test.zip | 13 MB
