@@ -18,6 +18,14 @@
 * [Copying podcasts to local device via USB.mp4](https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorTutorials/Copying-podcasts-to-local-device-via-USB.mp4) | 44.5 MB
 * [Copying podcasts to local device via Google drive.mp4](https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorTutorials/Copying-podcasts-to-local-device-via-Gdrive.mp4) | 47.9 MB
 
+
+## Real time editor examples
+*  [WebEditor Real time simple example 1](https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorTutorials/Real-time-test-in-the-adaptive-podcast-editor-01.mp4) | 13.2 MB
+*  [WebEditor Real time simple example 2](https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorTutorials/Real-time-test-in-the-adaptive-podcast-editor-02.mp4) | 14.4 MB
+*  [WebEditor Real time switching example 1 - Female](https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorTutorials/Real-time-test-in-the-adaptive-podcast-editor-03.mp4) | 8.5 MB
+*  [WebEditor Real time switching example 2 - Male](https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorTutorials/Real-time-test-in-the-adaptive-podcast-editor-04.mp4) | 9.8 MB
+
+
 ## Downloadable editor demos to try:
 We have created a number of podcasts which can be downloaded and loaded into the editor. These can be used for educational purposes only.
 
