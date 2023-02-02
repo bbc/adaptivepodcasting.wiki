@@ -32,3 +32,7 @@ We have created a number of podcasts which can be downloaded and loaded into the
 * Is Santa on the Way? - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Is-Santa-on-the-way_AP-editor.zip
 
 * The Mindcast Introduction - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/The-mindcast-introduction-AP-editor.zip
+
+* Real time test - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Real-time-test.zip
+
+* Long real time test - https://connectedstudio-perceptivepod.s3.eu-west-1.amazonaws.com/editorDemos/Real-time-long-test.zip
