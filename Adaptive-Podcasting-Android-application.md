@@ -1,0 +1,36 @@
+# Adaptive podcasting player application
+
+The player application currently only works on Google Android devices.
+
+It can be installed using the [Google play store link](https://play.google.com/store/apps/details?id=uk.co.bbc.perceptivepodcasts).
+
+## The player device
+
+### Preference and information
+
+#### RSS feed URL
+Choose where to pull new podcast updates from
+
+#### Delete all downloads
+Delete all downloaded podcasts from the device
+
+#### User Activity Monitoring
+Detects whether the user is , such as:
+
+* In a vehicle
+* On a bicycle
+* Running
+* Being Still
+* Walking
+
+#### User Nickname
+Override the name of the user
+
+#### Speed override
+Global speed multiplier
+
+Time squeeze importance
+Global settings for time importance
+* Full,
+* Short
+* Highlights
