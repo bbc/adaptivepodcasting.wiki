@@ -15,7 +15,7 @@ Choose where to pull new podcast updates from
 Delete all downloaded podcasts from the device
 
 #### User Activity Monitoring
-Detects whether the user is , such as:
+Detects what the [users activity]( https://developer.android.com/guide/topics/location/transitions) is, such as:
 
 * In a vehicle
 * On a bicycle
