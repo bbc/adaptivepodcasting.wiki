@@ -22,6 +22,7 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Adrian Gradinar
 * Paul Coluton
 * Jonathan Dovey
+* Lauren Ward
 * Joseph Amoah
 * Phil Stenton
 * Scott Crawley
@@ -31,6 +32,7 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Marian Ursu
 * Roxann Asquith
 * Alex Stone
+* Ken Brown
 * James Cook
 * Thomas Hetherington
 * Bronnie McCarthy
@@ -55,3 +57,4 @@ Adaptive podcasting would not have happen if it was not for the support and coll
 * Stephen Jolly
 * Ido Azil
 * Richard Bell
+* Dan Johnston
