@@ -29,8 +29,8 @@ Override the name of the user
 #### Speed override
 Global speed multiplier
 
-Time squeeze importance
-Global settings for time importance
+#### Time squeeze importance
+Global settings for time importance ([learn more here](https://www.bbc.co.uk/rd/publications/research-395-object-based-audio-adaptive-personalisable-narrative-metadata-hearing))
 * Full,
 * Short
 * Highlights
