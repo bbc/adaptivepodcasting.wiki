@@ -4,6 +4,8 @@ The player application currently only works on Google Android devices.
 
 It can be installed using the [Google play store link](https://play.google.com/store/apps/details?id=uk.co.bbc.perceptivepodcasts).
 
+---
+
 ## The player device
 
 ### Preference and information
