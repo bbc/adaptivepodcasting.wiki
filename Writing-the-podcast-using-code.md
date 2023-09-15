@@ -481,7 +481,7 @@ City (eg Manchester)
 null (if location is turned off or can’t be found)
 
 relatedAction = “”
-	Returns
+Returns
 Country (eg UK)
 null (if location is turned off or can’t be found)
 
@@ -511,3 +511,38 @@ Returns:
 
 relatedAction = “”
 Returns volume percentage (eg 80 %)
+
+## Extensions and namespaces
+
+XML has support for [namespaces](https://www.w3.org/TR/xml-names/#ns-decl), which provides a clean way to extend the XML/SMIL code.
+The [University of York Audiolab](https://audiolab.york.ac.uk/), have implemented accessibility features using this model. You can learn more about this work in [this BBC paper.](https://www.bbc.co.uk/rd/publications/research-395-object-based-audio-adaptive-personalisable-narrative-metadata-hearing).
+
+### Narrative importance
+[requires latest version of the player, not currently on the play store]
+
+Narrative importance can be thought about like a explicit switch, which is set in the player preferences
+It is defined by adding the attribute ni (narrative importance)
+
+Accepted values:
+* essential
+* high
+* medium
+* low
+
+Essential is dialogue and important effects
+High is Music
+Medium is Effects
+Low is Ambiance (crickets etc.)
+
+**Example of the code**
+Note: only one will play
+
+```
+<par inTime="0.5">
+<audio volLeft="0.5" volRight="0.5" ni="essential" src="AUDIO/TurningForest_NI_0_Essential.ogg"></audio>
+<audio volLeft="0.5" volRight="0.5" ni="high" src="AUDIO/TurningForest_NI_1_High_Importance.ogg"></audio>
+<audio volLeft="0.5" volRight="0.5" ni="medium" src="AUDIO/TurningForest_NI_2_Med_Imp.ogg"></audio>
+<audio volLeft="0.5" volRight="0.5" ni="low" src="AUDIO/TurningForest_NI_3_Low_Importance.ogg"></audio>
+</par>
+```
+
