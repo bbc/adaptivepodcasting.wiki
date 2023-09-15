@@ -520,7 +520,9 @@ The [University of York Audiolab](https://audiolab.york.ac.uk/), have implemente
 ### Narrative importance
 [requires latest version of the player, not currently on the play store]
 
-Narrative importance can be thought about like a explicit switch, which is set in the player preferences
+Narrative importance can be thought about like a explicit switch, which is set in the player slider which appears in the player.
+Slider linearly moves between TVMix and Acc. [Accessible] Mix
+
 It is defined by adding the attribute ni (narrative importance)
 
 Accepted values:
@@ -545,4 +547,48 @@ Note: only one will play
 <audio volLeft="0.5" volRight="0.5" ni="low" src="AUDIO/TurningForest_NI_3_Low_Importance.ogg"></audio>
 </par>
 ```
+
+### Time squeeze importance
+[requires latest version of the player, not currently on the play store]
+
+Time squeeze importance can be thought about like a explicit switch, which is set in the player preference setting
+The setting allows - Full, Short, Highlights.
+
+It is defined by adding the attribute tsi (time squeeze importance) and only works in seq and par elements
+There is also an optional description attribute, it is good practice to add it for accessibility
+
+Accepted values:
+* essential
+* high
+* medium
+* low
+
+Essential is dialogue and important effects
+High is Music
+Medium is Effects
+Low is Ambiance (crickets etc.)
+
+**Example of the code**
+Combines Narrative importance and Time squeeze importance
+
+```
+<seq>
+<par tsi="medium" description="S1 Chat">
+<audio ni="essential" src="AUDIO/S_S01Chat.mp3"></audio>
+<audio ni="low" src="AUDIO/S_S01Chat_FX.mp3"></audio>
+</par>
+<par tsi="essential" description="S2 Neuroscience and early development for beginners">
+<audio ni="essential" src="AUDIO/S2Neurosci.mp3"></audio>
+<audio ni="low" volLeft="0.25" volRight="0.25" clipIn="18" src="AUDIO/M_4BarF.mp3"></audio>
+</par>
+<par tsi="low" description="Ident">
+<audio inTime="1.5" ni="high" src="AUDIO/Ident.mp3"></audio>
+<audio ni="low" volLeft="0.5" volRight="0.5" duration="6" loop="true" src="AUDIO/M_2bar48Kzc.mp3"></audio>
+</par>
+</seq>
+```
+
+
+
+
 
